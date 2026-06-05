@@ -1,0 +1,9 @@
+langchain
+langchain-text-splitters
+langchain-google-genai
+langchain-huggingface
+langchain-qdrant
+qdrant-client
+langchain-openai
+python-dotenv
+sentence-transformers
